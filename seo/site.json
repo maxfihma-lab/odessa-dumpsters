@@ -1,0 +1,11 @@
+{
+  "name": "Odessa Dumpsters",
+  "url": "https://odessadumpsters.com",
+  "gsc_property": "https://odessadumpsters.com/",
+  "recipients": ["max@fihmaadvisory.com"],
+  "brand_terms": ["odessa dumpsters"],
+  "content_globs": ["*.html"],
+  "content_exclude": ["index.html", "404.html"],
+  "non_topic_pages": ["/"],
+  "content_prefix": "/"
+}
