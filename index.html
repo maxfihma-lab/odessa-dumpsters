@@ -591,6 +591,7 @@
             if (!res.ok) throw new Error("Request failed");
             return res.json();
           }).then(function () {
+            if (window.gtag) { gtag("event", "generate_lead", { form_name: "estimate_request" }); }
             status.textContent = "Request sent — thanks, " + name.split(" ")[0] + ". A local provider will review your request and get back to you with an estimate.";
             status.classList.add("ok");
             document.getElementById("msgInput").value = "";
