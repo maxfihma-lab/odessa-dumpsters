@@ -1,35 +1,27 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-15",
   "topic_pick": {
-    "query": "dumpster rental odessa tx",
-    "impressions": 202,
-    "position": 35.5,
+    "query": "dumpster rental odessa",
+    "impressions": 28,
+    "position": 32.7,
     "pages_now": [
       "/"
     ],
     "related": [
       {
-        "query": "dumpster rental odessa",
-        "impressions": 29
+        "query": "dumpster rental west odessa tx",
+        "impressions": 13
       },
       {
         "query": "dumpster rental",
-        "impressions": 12
-      },
-      {
-        "query": "dumpster rental west odessa tx",
-        "impressions": 12
-      },
-      {
-        "query": "odessa tx dumpster rental",
         "impressions": 10
       },
       {
-        "query": "dumpster odessa tx",
-        "impressions": 9
+        "query": "roll off dumpster rental odessa tx",
+        "impressions": 10
       },
       {
-        "query": "odessa dumpster rental",
+        "query": "odessa dumpster",
         "impressions": 9
       },
       {
@@ -37,7 +29,15 @@
         "impressions": 9
       },
       {
-        "query": "odessa dumpster",
+        "query": "odessa tx dumpster rental",
+        "impressions": 9
+      },
+      {
+        "query": "dumpster odessa",
+        "impressions": 8
+      },
+      {
+        "query": "dumpster odessa tx",
         "impressions": 8
       }
     ]
@@ -45,10 +45,16 @@
   "refresh": [],
   "post_ideas": [
     {
+      "query": "roll off dumpster rental odessa tx",
+      "page": "https://odessadumpsters.com/",
+      "impressions": 10,
+      "position": 12.8
+    },
+    {
       "query": "dumpster rental",
       "page": "https://odessadumpsters.com/",
-      "impressions": 12,
-      "position": 15.9
+      "impressions": 10,
+      "position": 14.5
     }
   ]
 }
